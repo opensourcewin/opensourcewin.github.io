@@ -3958,7 +3958,7 @@
   },
   {
     "year": 2026,
-    "update": "2026 年 11 月",
+    "update": "2026 年 12 月",
     "annualRanking": [
       {
         "ranking": 1,
@@ -4462,14 +4462,14 @@
         "github_id": 24123821,
         "github_avatar": "https://avatars.githubusercontent.com/u/24123821?v=4",
         "location": "shanghai",
-        "github_name": "sendaoYan"
+        "github_name": "Sendao Yan"
       },
       {
         "ranking": 64,
         "login": "Aleksanaa",
         "github_id": 42209822,
         "github_avatar": "https://avatars.githubusercontent.com/u/42209822?v=4",
-        "location": "Singapore",
+        "location": "Beijing",
         "github_name": "Aleksana"
       },
       {
@@ -4589,7 +4589,7 @@
         "login": "hengfeiyang",
         "github_id": 1628250,
         "github_avatar": "https://avatars.githubusercontent.com/u/1628250?v=4",
-        "location": "Shanghai",
+        "location": "San Francisco, United States",
         "github_name": "Hengfei Yang"
       },
       {
@@ -4613,7 +4613,7 @@
         "login": "sxzz",
         "github_id": 6481596,
         "github_avatar": "https://avatars.githubusercontent.com/u/6481596?v=4",
-        "location": "[Tokyo, Shenzhen]",
+        "location": "Tokyo",
         "github_name": "Kevin Deng"
       },
       {
